@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/README.md
+!/web/
+!/web/**/
+!/web/**/*.js
+!/web/**/*.css
+!/web/index.html
+!/web/FACT_CHECK_REPORT.md
